@@ -21,7 +21,7 @@ I am **Nilüfer Göriş**, a Computer Science student passionate about software 
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
----
+<!-- --- -->
 
 <!--## 📊 GitHub Stats-->
 <!--![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=niluferg1212&layout=compact&theme=tokyonight)-->
