@@ -23,8 +23,8 @@ I am **Nilüfer Göriş**, a Computer Science student passionate about software 
 
 ---
 
-## 📊 GitHub Stats
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=niluferg1212&layout=compact&theme=tokyonight)
+<!--## 📊 GitHub Stats-->
+<!--![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=niluferg1212&layout=compact&theme=tokyonight)-->
 
 ---
 
