@@ -2,10 +2,14 @@
 
 I am **Nilüfer Göriş**, a Computer Science student passionate about software development and technology.  
 
-- 📱 Currently learning **Mobile Application Testing**  
+- 📱 Learned **Mobile Application Testing**  
 - 🌐 Built my own **personal website**  
-- 💡 Always eager to learn new tools and improve my problem-solving skills  
-
+- 💡 Always eager to learn new tools and improve my problem-solving skills
+- 🖥️ Skilled in **Python**  
+- 🌐 Experienced with **HTML & CSS**  
+- ☕ Proficient in **Java**   
+- 🔧 Familiar with **Git & collaborative development**
+  
 ---
 
 ## 🔗 Connect with me
